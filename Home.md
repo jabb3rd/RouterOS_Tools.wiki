@@ -2,8 +2,8 @@ Here are some tools for RouterOS security testing purposes. **Please use them on
 
 # Credentials' extractor
 [winbox-extract-passwords.py](https://github.com/jabberd/RouterOS_Tools/blob/master/winbox-extract-passwords.py) is based on [winbox service vulnerability](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-14847).
-It's based on [PoC](https://github.com/jabberd/RouterOS_Tools/blob/master/poc/getuserdat.py), which is, initially, has come from [this script](https://github.com/jabberd/RouterOS_Tools/blob/master/poc/getfile.py) and from [there](https://github.com/BigNerd95/RouterOS-Backup-Tools/blob/master/extract_user.py) (thanks to [BigNerd95](https://github.com/BigNerd95/))
-The tool aims to quickly get the credentials from the hosts' list, which is a plain text file with one host per line. The tools doesn't scan hosts itself, so you have to use nmap or something like that. Also there's an issue: sometimes the credentials aren't downloaded with the first run (it makes only one attempt per host), so you probably have to handle it by yourself.
+It's based on [PoC](https://github.com/jabberd/RouterOS_Tools/blob/master/poc/getuserdat.py), which is, initially, has come from [this script](https://github.com/jabberd/RouterOS_Tools/blob/master/poc/getfile.py) and from [there](https://github.com/BigNerd95/RouterOS-Backup-Tools/blob/master/extract_user.py) (thanks to [BigNerd95](https://github.com/BigNerd95/)).
+The tool aims to quickly get the credentials from the hosts' list, which is a plain text file with one host per line. It doesn't scan hosts itself, so you have to use **nmap** or something like that. Also there's an issue: sometimes the credentials aren't downloaded with the first run (it makes only one attempt per host), so you probably have to handle it by yourself.
 
 # Credentials' bruteforcers
 All these tools use predefined hosts' list (or a single host name) and login/password list (or just _--default_ parameter to use "admin" with an empty password). The hosts' list is described above, and the login/passwords list is also a plain text file, in which logins and passwords are delimited by **Tab**, a pair per line.
